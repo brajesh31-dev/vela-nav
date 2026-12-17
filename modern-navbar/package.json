@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/modern-navbar",
+  "version": "1.0.0",
+  "description": "A black capsule navigation element with native links and rolling text.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {".": "./modern-navbar.js", "./style.css":"./modern-navbar.css", "./mark.webp":"./assets/vela-door.webp"},
+  "files":["modern-navbar.js","modern-navbar.css","assets","demo.css","showcase.html","full.html","README.md","LICENSE"],
+  "publishConfig":{"registry":"https://npm.pkg.github.com"},
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/vela-nav.git","directory":"modern-navbar"}
+}
