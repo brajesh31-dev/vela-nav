@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;color:#fff;background:#0b0928}liquid-shader-navbar{display:block;position:relative;min-height:100svh;overflow:hidden;isolation:isolate;background:#0a092f;color:#eeeefe;font:600 12px/1.2 system-ui,sans-serif;--hue:0deg;--position:50%}
+liquid-shader-navbar [data-field]{position:absolute;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(145deg,#070619 5%,#0f1055 42%,#2607ff 80%,#a9acff);filter:hue-rotate(var(--hue));transition:filter .42s cubic-bezier(.16,.72,.25,1)}
+liquid-shader-navbar img{width:100%;height:100%;object-fit:cover;opacity:.77;animation:light-field 18s infinite alternate ease-in-out}
+@keyframes light-field{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,-2%)}}
+liquid-shader-navbar [data-rail]{position:relative;margin:0 auto;border-top:10px solid #bcb9df27;display:flex;justify-content:center}
+liquid-shader-navbar [data-housing]{position:relative;display:grid;justify-items:center;width:56px;min-height:22px;border-radius:0 0 16px 16px;background:#bdbae41c;backdrop-filter:blur(16px);box-shadow:0 1px 0 #eaeaee15;transition:width .42s cubic-bezier(.16,.82,.25,1),min-height .35s}
+liquid-shader-navbar[data-expanded] [data-housing]{width:min(497px,calc(100vw - 24px));min-height:43px}
+liquid-shader-navbar button{position:absolute;top:-4px;font:600 10px system-ui,sans-serif;white-space:nowrap;color:#fff;border:0;background:transparent;border-radius:8px;height:24px;cursor:pointer;z-index:2}
+liquid-shader-navbar button:before{content:"";display:inline-block;width:4px;height:4px;margin-right:5px;border-radius:50%;vertical-align:2px;background:#c7b5ff;box-shadow:0 0 8px 2px #9d7fff}
+liquid-shader-navbar[data-expanded] button{top:-10px;height:10px;font-size:0;opacity:0;transform:translateY(-2px)}
+liquid-shader-navbar[data-expanded] button:focus-visible{top:-6px;height:18px;opacity:1;font-size:9px;background:#242342;color:#fff;outline:1px solid currentColor}
+liquid-shader-navbar nav{display:flex;gap:clamp(4px,1.55vw,22px);align-items:center;visibility:hidden;opacity:0;position:absolute;inset:0 auto;white-space:nowrap;transition:opacity .28s .08s}
+liquid-shader-navbar[data-expanded] nav{visibility:visible;opacity:1}
+liquid-shader-navbar a{color:#dddbe5;text-decoration:none;padding:5px 2px}
+liquid-shader-navbar a:is(:hover,[data-active]){color:white;text-shadow:0 0 13px #c7c0ff}
+liquid-shader-navbar a:focus-visible{outline:2px solid #e4ccff;outline-offset:2px;border-radius:4px}
+liquid-shader-navbar sup{padding-left:2px;font-size:6px;color:#c0bdde}
+liquid-shader-navbar .cta{border-left:1px solid #eaeaee3f;padding-left:10px;font-size:10px}
+liquid-shader-navbar [data-glint]{display:block;position:absolute;left:var(--position);bottom:-4px;width:42px;height:9px;transform:translateX(-50%);border-radius:100%;background:radial-gradient(ellipse,#e8ddffb0,#ac99ff10 65%,transparent 75%);box-shadow:0 6px 19px -5px #a692f6;transition:left .37s cubic-bezier(.16,.72,.25,1),opacity .2s;opacity:0;pointer-events:none}
+liquid-shader-navbar[data-expanded] [data-glint]{opacity:1}
+@media(max-width:510px){liquid-shader-navbar[data-expanded] [data-housing]{width:min(255px,calc(100vw - 26px));min-height:245px}liquid-shader-navbar nav{display:grid;width:100%;padding:12px 22px;gap:4px}liquid-shader-navbar .cta{border-left:0;border-top:1px solid #eaeaee3f;padding:10px 2px 3px}}
+@media(prefers-reduced-motion:reduce){liquid-shader-navbar *,liquid-shader-navbar img{animation:none!important;transition:none!important}}
