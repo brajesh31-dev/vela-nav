@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/compact-dropdown-nav",
+  "version": "1.0.0",
+  "description": "Glass navigation with an editorial alpine backdrop and two responsive dropdown layouts.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./compact-dropdown-nav.js",
+    "./style.css": "./compact-dropdown-nav.css",
+    "./summit.webp": "./assets/sunlit-summit.webp"
+  },
+  "files": [
+    "compact-dropdown-nav.js",
+    "compact-dropdown-nav.css",
+    "showcase.html",
+    "full.html",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/vela-nav.git",
+    "directory": "compact-dropdown-nav"
+  }
+}
