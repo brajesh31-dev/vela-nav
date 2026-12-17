@@ -28,12 +28,13 @@ jobs:
           python inset-push-menu/test/browser.py
           python pill-dropdown-nav/test/browser.py
           python liquid-shader-navbar/test/browser.py
+          python compact-dropdown-nav/test/browser.py
       - if: github.event_name != 'pull_request'
         run: |
           mkdir _site
           cp index.html site.css _site/
-          cp -R modern-navbar inset-push-menu pill-dropdown-nav liquid-shader-navbar _site/
-          rm -rf _site/modern-navbar/test _site/inset-push-menu/test _site/pill-dropdown-nav/test _site/liquid-shader-navbar/test
+          cp -R modern-navbar inset-push-menu pill-dropdown-nav liquid-shader-navbar compact-dropdown-nav _site/
+          rm -rf _site/modern-navbar/test _site/inset-push-menu/test _site/pill-dropdown-nav/test _site/liquid-shader-navbar/test _site/compact-dropdown-nav/test
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
