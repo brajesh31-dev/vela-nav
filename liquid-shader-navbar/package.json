@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/liquid-shader-navbar",
+  "version": "1.0.0",
+  "description": "Frosted navigation with a reactive color field and luminous edge.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./liquid-shader-navbar.js",
+    "./style.css": "./liquid-shader-navbar.css",
+    "./field.webp": "./assets/indigo-field.webp"
+  },
+  "files": [
+    "liquid-shader-navbar.js",
+    "liquid-shader-navbar.css",
+    "showcase.html",
+    "full.html",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/vela-nav.git",
+    "directory": "liquid-shader-navbar"
+  }
+}
