@@ -1,0 +1,38 @@
+import os
+from playwright.sync_api import sync_playwright, expect
+
+BASE = "http://127.0.0.1:8765/pill-dropdown-nav/"
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_EXECUTABLE"), args=["--no-sandbox"])
+    page = b.new_page(viewport={"width": 1100,"height": 700})
+    page.goto(BASE + "full.html")
+    assert page.get_by_role("navigation").bounding_box()["width"] == 390
+    a = page.get_by_role("button",name="Platform")
+    a.hover()
+    expect(a).to_have_attribute("aria-expanded","true")
+    expect(page.get_by_role("link",name="Overview")).to_be_visible()
+    c = page.get_by_role("button",name="Company")
+    c.hover()
+    expect(a).to_have_attribute("aria-expanded","false")
+    expect(page.get_by_role("link",name="Careers")).to_be_visible()
+    c.focus()
+    page.keyboard.press("ArrowDown")
+    expect(page.get_by_role("link",name="About")).to_be_focused()
+    page.keyboard.press("Escape")
+    expect(c).to_be_focused()
+    expect(c).to_have_attribute("aria-expanded","false")
+    auto = b.new_page()
+    auto.goto(BASE + "showcase.html")
+    expect(auto.get_by_role("button",name="Platform")).to_have_attribute("aria-expanded","true",timeout=4500)
+    mobile = b.new_page(viewport={"width":390,"height":844},has_touch=True,is_mobile=True,reduced_motion="reduce")
+    mobile.goto(BASE + "showcase.html")
+    btn = mobile.get_by_role("button",name="Menu")
+    expect(btn).to_have_attribute("aria-expanded","false")
+    btn.tap()
+    mb = mobile.get_by_role("button",name="Resources")
+    mb.tap()
+    expect(mobile.get_by_role("link",name="Guides")).to_be_visible()
+    mb.tap()
+    expect(mb).to_have_attribute("aria-expanded","false")
+    assert mobile.evaluate("document.documentElement.scrollWidth===innerWidth")
+    print("Pill Dropdown Nav hover, highlight geometry, focus, Escape, autoplay, touch accordion and mobile layout verified.")
