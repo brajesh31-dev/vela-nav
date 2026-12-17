@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/inset-push-menu",
+  "version": "1.0.0",
+  "description": "An inset side menu with native links, staggered navigation and page reveal.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {".": "./inset-push-menu.js", "./style.css": "./inset-push-menu.css"},
+  "files": ["inset-push-menu.js", "inset-push-menu.css", "showcase.html", "full.html", "README.md", "LICENSE"],
+  "publishConfig": {"registry": "https://npm.pkg.github.com"},
+  "repository": {"type": "git", "url": "git+https://github.com/brajesh31-dev/vela-nav.git", "directory": "inset-push-menu"}
+}
