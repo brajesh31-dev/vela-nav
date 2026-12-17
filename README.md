@@ -1,2 +1,18 @@
-# vela-nav
-Interactive navigation components with original artwork, responsive menus, and live demos.
+# Vela Nav
+
+Vela Nav is a collection of original, browser-native navigation components. Demos run directly in the light gallery and are also available as full-page examples.
+
+| Component | Behavior |
+|---|---|
+| [Modern Navbar](modern-navbar/) | Black capsule navigation with rolling desktop labels and an accessible mobile menu. |
+
+## Preview locally
+Run `python -m http.server 8765` at the repository root and open `http://localhost:8765`.
+
+## Use the component
+See the component's README and full-page example for its import and markup. The live showcase uses the same component code as the standalone example; autoplay is a showcase-only option.
+
+## Verification
+The GitHub Pages workflow runs the desktop and mobile Chromium checks before deploying. Local checks require `pip install -r requirements-browser.txt` and `python -m playwright install chromium` with the server already running on port 8765.
+
+Original code is MIT-licensed. Vela Rooms is an example studio wordmark, and the doorway image is original generated artwork.
