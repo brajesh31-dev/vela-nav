@@ -1,0 +1,9 @@
+# Vela Nav
+
+Six dependency-free browser custom elements for navigation. See the README and component directories for HTML examples and install instructions.
+
+- [Gallery](https://brajesh31-dev.github.io/vela-nav/)
+- [Source](https://github.com/brajesh31-dev/vela-nav)
+- [Package and release guide](https://github.com/brajesh31-dev/vela-nav/blob/main/docs/COLLECTION-RELEASE.md)
+
+Components: Modern Navbar, Inset Push Menu, Pill Dropdown Nav, Liquid Shader Navbar, Compact Dropdown Nav, and Node Navigation. The full demos run without an application framework. Keep autoplay off for production navigation.
