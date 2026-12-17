@@ -8,6 +8,7 @@ Vela Nav is a collection of original, browser-native navigation components. Demo
 
 | [Inset Push Menu](inset-push-menu/) | Editorial side panel with a page reveal and native links. |
 | [Pill Dropdown Nav](pill-dropdown-nav/) | Floating product navigation with sliding highlights and mobile accordions. |
+| [Liquid Shader Navbar](liquid-shader-navbar/) | Frosted rail with a reactive indigo field and edge light. |
 
 ## Preview locally
 Run `python -m http.server 8765` at the repository root and open `http://localhost:8765`.
