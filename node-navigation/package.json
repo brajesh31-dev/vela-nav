@@ -1,0 +1,27 @@
+{
+  "name": "@brajesh31-dev/node-navigation",
+  "version": "1.0.0",
+  "description": "Capsule navigation with an interactive drifting node web.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./node-navigation.js",
+    "./style.css": "./node-navigation.css"
+  },
+  "files": [
+    "node-navigation.js",
+    "node-navigation.css",
+    "showcase.html",
+    "full.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/vela-nav.git",
+    "directory": "node-navigation"
+  }
+}
