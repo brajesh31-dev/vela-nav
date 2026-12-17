@@ -1,0 +1,27 @@
+{
+  "name": "@brajesh31-dev/pill-dropdown-nav",
+  "version": "1.0.0",
+  "description": "Responsive floating pill navigation with sliding hover highlight and dropdown panels.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./pill-dropdown-nav.js",
+    "./style.css": "./pill-dropdown-nav.css"
+  },
+  "files": [
+    "pill-dropdown-nav.js",
+    "pill-dropdown-nav.css",
+    "showcase.html",
+    "full.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/vela-nav.git",
+    "directory": "pill-dropdown-nav"
+  }
+}
